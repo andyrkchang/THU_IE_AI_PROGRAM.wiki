@@ -1,1 +1,1 @@
-https://github.com/andyrkchang/THU_IE_AI_PROGRAM/blob/master/Regularization.PNG
+  
